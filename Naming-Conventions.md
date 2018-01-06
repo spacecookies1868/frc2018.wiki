@@ -6,11 +6,11 @@ Use CamelCase.
 
 Be concise.
 
-**Variable Names**__
-Good: catapultMotor, fireButton, isDone__
+**Variable Names** <br/>
+Good: catapultMotor, fireButton, isDone <br/>
 Bad: motorForTheCatapultThatShootsBalls, b1, cat, jellybean
 
-**Method Names**__
-Always capitalize first letter of functions.__
+**Method Names** <br/>
+Always capitalize first letter of functions. <br/>
 Accessors and mutators for variables are always SetVariableName and GetVariableName.
 
