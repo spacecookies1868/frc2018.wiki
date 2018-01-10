@@ -7,7 +7,8 @@ Ongoing Projects:
 ## Commenting Code
 We will be using Doxygen this season.
 
-example
+### Commenting methods:
+
 example
 example
 example
